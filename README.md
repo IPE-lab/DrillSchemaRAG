@@ -33,7 +33,3 @@ The full extraction pipeline is available through `run.py` with a configured lan
 - `src/llm/`: configurable language-model and embedding interfaces.
 - `prompts/`: general extraction prompt templates.
 - `ontology/`: public, representative schema tables and a structural constraint used by the local check.
-
-## Before public release
-
-Review all code and text for restricted information and approve the code and ontology license. Upload only this reviewed directory, never the original project directory or its history. Describe the ontology files as the representative public schema shown here.
