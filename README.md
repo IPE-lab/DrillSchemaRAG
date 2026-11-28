@@ -2,6 +2,12 @@
 
 Research software for evidence-traceable knowledge extraction and reuse in offshore well planning. The package covers document segmentation, ontology-guided extraction, knowledge graph construction and validation, evidence retrieval, and planning support.
 
+## Associated paper
+
+Jiahao Zhang, Botao Lin, Xueyin Han, Han Meng, and Yan Jin. "Evidence Traceable Knowledge Extraction and Reuse for Offshore Well Planning." *SPE Journal*, SPE 237363 (accepted; final publication details pending).
+
+**DOI:** Link to be added after online publication.
+
 ## Method overview
 
 ![DrillSchemaRAG workflow: schema-guided knowledge graph construction, cross-document alignment, and hybrid retrieval](assets/DrillSchemaRAG-overview.png)
