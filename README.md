@@ -4,9 +4,9 @@ Research software for evidence-traceable knowledge extraction and reuse in offsh
 
 ## Associated paper
 
-Jiahao Zhang, Botao Lin, Xueyin Han, Han Meng, and Yan Jin. "Evidence Traceable Knowledge Extraction and Reuse for Offshore Well Planning." *SPE Journal*, SPE 237363 (accepted; final publication details pending).
+Zhang, Jiahao, Lin, Botao, Han, Xueyin, Meng, Han, and Yan Jin. "Evidence Traceable Knowledge Extraction and Reuse for Offshore Well Planning." SPE J. (2026;): doi: https://doi.org/10.2118/237363-PA.
 
-**DOI:** Link to be added after online publication.
+**DOI:** https://doi.org/10.2118/237363-PA.
 
 ## Method overview
 
